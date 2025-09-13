@@ -1,0 +1,1 @@
+window.offline_id = '68c3ec2e65c1d73b31a7ade7';
